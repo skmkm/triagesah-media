@@ -1,0 +1,12 @@
+{
+  "name": "triagesah-media-server",
+  "version": "1.0.0",
+  "description": "Local media file server for TriageSah — replaces uguu.se",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

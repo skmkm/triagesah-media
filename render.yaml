@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: triagesah-media
+    runtime: node
+    plan: free
+    buildCommand: echo "no build needed"
+    startCommand: node server.js
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      # Set this in Render dashboard after deploying n8n:
+      # - key: N8N_URL
+      #   value: https://triagesah-n8n.onrender.com
